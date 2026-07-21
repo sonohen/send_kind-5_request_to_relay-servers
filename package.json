@@ -1,0 +1,16 @@
+{
+  "name": "nostr-delete",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Delete Nostr events (reactions, reposts, etc.) from relays via NIP-09 deletion requests",
+  "scripts": {
+    "delete-reactions": "node delete-events.js --kind=7",
+    "delete-reposts": "node delete-events.js --kind=6,16"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nostr-tools": "^2.24.0",
+    "ws": "^8.18.0"
+  }
+}
