@@ -11,6 +11,6 @@
   "dependencies": {
     "dotenv": "^16.4.5",
     "nostr-tools": "^2.24.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   }
 }
